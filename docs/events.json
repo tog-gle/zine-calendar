@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-26T06:49:56.979669",
-  "count": 65,
+  "updated_at": "2026-11-30T06:07:54.567408",
+  "count": 66,
   "events": [
     {
       "title": "TOKYO ART BOOK FAIR",
@@ -586,6 +586,15 @@
       "url": "https://note.com/bookcultureclub/n/ned6e0d010984",
       "category": "ZINEフェス",
       "source": "zinefes_note"
+    },
+    {
+      "title": "COMITIA161",
+      "date": "2027-09-05",
+      "date_display": "2027年9月5日",
+      "venue": "東京ビッグサイト",
+      "url": "https://www.comitia.co.jp/html/schedule.html",
+      "category": "コミティア",
+      "source": "comitia"
     }
   ]
 }
