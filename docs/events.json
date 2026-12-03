@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T06:07:54.567408",
-  "count": 66,
+  "updated_at": "2026-12-03T23:44:22.097626",
+  "count": 68,
   "events": [
     {
       "title": "TOKYO ART BOOK FAIR",
@@ -145,15 +145,6 @@
       "url": "https://techbookfest.org/",
       "category": "技術書典",
       "source": "techbookfest"
-    },
-    {
-      "title": "ZINEフェス高知",
-      "date": "2026-11-29",
-      "date_display": "2026年11月29日",
-      "venue": "高知",
-      "url": "https://note.com/bookcultureclub/n/n300c680b84a6",
-      "category": "ZINEフェス",
-      "source": "zinefes_note"
     },
     {
       "title": "ZINEフェス東京",
@@ -336,6 +327,15 @@
       "source": "zinefes_note"
     },
     {
+      "title": "ZINEフェス東京",
+      "date": "2027-02-06",
+      "date_display": "2027年2月6日",
+      "venue": "東京",
+      "url": "https://note.com/bookcultureclub/n/nc2c1a506ecd1",
+      "category": "ZINEフェス",
+      "source": "zinefes_note"
+    },
+    {
       "title": "ZINEフェス奈良",
       "date": "2027-02-14",
       "date_display": "2027年2月14日",
@@ -395,6 +395,15 @@
       "date_display": "2027年2月28日",
       "venue": "動物＠神戸・三宮KIITOホール",
       "url": "https://note.com/bookcultureclub/n/n5c0ad31a0a67",
+      "category": "ZINEフェス",
+      "source": "zinefes_note"
+    },
+    {
+      "title": "ZINEフェス麺＠神戸・三宮KIITOホール",
+      "date": "2027-02-28",
+      "date_display": "2027年2月28日",
+      "venue": "麺＠神戸・三宮KIITOホール",
+      "url": "https://note.com/bookcultureclub/n/n28973108b67f?app_launch=false",
       "category": "ZINEフェス",
       "source": "zinefes_note"
     },
@@ -595,6 +604,15 @@
       "url": "https://www.comitia.co.jp/html/schedule.html",
       "category": "コミティア",
       "source": "comitia"
+    },
+    {
+      "title": "ZINEフェス茅ヶ崎",
+      "date": "2027-09-12",
+      "date_display": "2027年9月12日",
+      "venue": "茅ヶ崎",
+      "url": "https://note.com/bookcultureclub/n/n02f57f96e083",
+      "category": "ZINEフェス",
+      "source": "zinefes_note"
     }
   ]
 }
