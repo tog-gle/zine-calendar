@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T04:38:59.121615",
-  "count": 67,
+  "updated_at": "2026-12-18T09:23:30.136441",
+  "count": 68,
   "events": [
     {
       "title": "TOKYO ART BOOK FAIR",
@@ -325,6 +325,15 @@
       "url": "https://note.com/bookcultureclub/n/nc2c1a506ecd1",
       "category": "ZINEフェス",
       "source": "zinefes_note"
+    },
+    {
+      "title": "第3回ZINEスクエア京都",
+      "date": "2027-02-11",
+      "date_display": "2027年2月11日",
+      "venue": "京都市勧業館みやこめっせ（京都府京都市）",
+      "url": "https://note.com/nodo_zinesquare/n/n53feeeed2e6a",
+      "category": "その他",
+      "source": "manual"
     },
     {
       "title": "ZINEフェス奈良",
