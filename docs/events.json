@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T03:56:20.263310",
-  "count": 68,
+  "updated_at": "2026-12-24T04:52:09.315622",
+  "count": 64,
   "events": [
     {
       "title": "TOKYO ART BOOK FAIR",
@@ -147,42 +147,6 @@
       "source": "techbookfest"
     },
     {
-      "title": "ZINEフェス東京",
-      "date": "2026-12-05",
-      "date_display": "2026年12月5日",
-      "venue": "東京",
-      "url": "https://note.com/bookcultureclub/n/naf4b87294a29",
-      "category": "ZINEフェス",
-      "source": "zinefes_note"
-    },
-    {
-      "title": "ZINEフェス島根",
-      "date": "2026-12-06",
-      "date_display": "2026年12月6日",
-      "venue": "島根",
-      "url": "https://note.com/bookcultureclub/n/nf139406aadfb",
-      "category": "ZINEフェス",
-      "source": "zinefes_note"
-    },
-    {
-      "title": "ZINEフェス長崎",
-      "date": "2026-12-12",
-      "date_display": "2026年12月12日",
-      "venue": "長崎",
-      "url": "https://note.com/bookcultureclub/n/n104176a23abd",
-      "category": "ZINEフェス",
-      "source": "zinefes_note"
-    },
-    {
-      "title": "ZINEフェス大阪",
-      "date": "2026-12-13",
-      "date_display": "2026年12月13日",
-      "venue": "大阪",
-      "url": "https://note.com/bookcultureclub/n/nca4a49c40f36",
-      "category": "ZINEフェス",
-      "source": "zinefes_note"
-    },
-    {
       "title": "LOCAL 〇〇 BOOKS",
       "date": "2026-12-13",
       "date_display": "2026年12月13日",
@@ -190,15 +154,6 @@
       "url": "https://www.instagram.com/p/DeY13lGPNan/",
       "category": "その他",
       "source": "manual"
-    },
-    {
-      "title": "ZINEフェス群馬",
-      "date": "2026-12-19",
-      "date_display": "2026年12月19日",
-      "venue": "群馬",
-      "url": "https://note.com/bookcultureclub/n/na9b4208b49cd",
-      "category": "ZINEフェス",
-      "source": "zinefes_note"
     },
     {
       "title": "ZINE COMMUNITY（ジンコミ）",
@@ -575,6 +530,15 @@
       "date_display": "2027年7月4日",
       "venue": "秋田",
       "url": "https://note.com/bookcultureclub/n/n415aa6200691",
+      "category": "ZINEフェス",
+      "source": "zinefes_note"
+    },
+    {
+      "title": "ZINEフェス長野",
+      "date": "2027-07-10",
+      "date_display": "2027年7月10日",
+      "venue": "長野",
+      "url": "https://note.com/bookcultureclub/n/n59824b679983",
       "category": "ZINEフェス",
       "source": "zinefes_note"
     },
