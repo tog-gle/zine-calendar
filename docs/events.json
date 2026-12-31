@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T04:46:28.484132",
-  "count": 68,
+  "updated_at": "2026-12-31T04:58:49.195832",
+  "count": 69,
   "events": [
     {
       "title": "TOKYO ART BOOK FAIR",
@@ -433,6 +433,15 @@
       "url": "https://note.com/bookcultureclub/n/nea012f816ed7",
       "category": "ZINEフェス",
       "source": "zinefes_note"
+    },
+    {
+      "title": "まちのZINEフェス 西宮・甲東ホール",
+      "date": "2027-03-27",
+      "date_display": "2027年3月27日〜28日",
+      "venue": "甲東ホール（兵庫・西宮）",
+      "url": "https://zine-fest.tou10.jp/event/nishinomiya",
+      "category": "まちのZINEフェス",
+      "source": "mzfest"
     },
     {
       "title": "ZINEフェス大阪",
